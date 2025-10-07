@@ -1,0 +1,15 @@
+:root{--bg:#0b1020;--card:#151b2d;--text:#e8ecf1;--muted:#9aa8bc;--accent:#6ee7b7}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif}
+button{cursor:pointer}
+
+/* Responsive layout helpers */
+#root{display:grid}
+.container{width:100%;max-width:960px;margin:0 auto}
+
+@media (max-width: 640px){
+  form{padding:12px}
+  input{font-size:16px}
+  button{min-width:84px}
+}
